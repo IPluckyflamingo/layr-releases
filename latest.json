@@ -1,6 +1,6 @@
 {
-  "version": "0.9.19",
-  "sha256": "3da65d92456b490c59e141e443beea029f46ca34e09898c35e839926fd0d1ab4",
-  "size": 40550144,
-  "notes": "Your setup follows your account: settings, overlay customizations, Follow Reel images and sounds sync to your layrcontrol.com account."
+  "version": "0.9.20",
+  "sha256": "58c0a5930ce35b7ef30b9b20cde28d8525f324bde5ce462eab3a89f5a841d581",
+  "size": 40613480,
+  "notes": "27 new overlays (45 total) in new categories: goals, latest cards, gift jar, fireworks, wheel, team battle, chat poll, subathon timer, webcam frames, scenes and more."
 }
