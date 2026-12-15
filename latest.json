@@ -1,6 +1,6 @@
 {
-  "version": "0.9.16",
-  "sha256": "31f18cefc0826e6f371a70a09c10e904f0fcba8c8e8d38d68ac19c105be0976e",
-  "size": 40524922,
-  "notes": "Smooth tab switching: previews load once and stay loaded, so switching back to Overlays is instant."
+  "version": "0.9.17",
+  "sha256": "9caa0a449e40756c5d52cd0c6f2143b274192b73c43d9e54ca61e2e2ac686164",
+  "size": 40527524,
+  "notes": "Smooth page transitions: pages crossfade, the left-bar highlight slides to the tab you pick."
 }
