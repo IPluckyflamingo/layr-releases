@@ -1,6 +1,6 @@
 {
-  "version": "0.9.21",
-  "sha256": "8df4d460c4e583ffccf26b1aa88f48ec22f8c4ee580461eb945bd7b19fb07c24",
-  "size": 40653645,
-  "notes": "Text-to-speech rebuilt: 82 natural voices, who-can-speak rules, voices per role and viewer, !voice command, spam protection, queue and log."
+  "version": "0.9.22",
+  "sha256": "96547f7d6eef0db5808d854c953bcd3c67f4465cd5309e7c77e257132ec61ee3",
+  "size": 40695007,
+  "notes": "Spotify song requests (!sr) with rules, skip voting and history, plus Now Playing and Song Queue overlays."
 }
