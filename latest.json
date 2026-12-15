@@ -1,6 +1,6 @@
 {
-  "version": "0.9.22",
-  "sha256": "96547f7d6eef0db5808d854c953bcd3c67f4465cd5309e7c77e257132ec61ee3",
-  "size": 40695007,
-  "notes": "Spotify song requests (!sr) with rules, skip voting and history, plus Now Playing and Song Queue overlays."
+  "version": "0.9.23",
+  "sha256": "33e5b6050011d03c9b10004397ea80cb8223cd72b0a3a941d7200f4ffe25f389",
+  "size": 40088408,
+  "notes": "Smoother Overlays page: only the previews on screen load and animate, previews you scroll past pause, and everything else waits until you scroll near it."
 }
