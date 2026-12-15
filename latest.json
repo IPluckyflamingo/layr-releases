@@ -1,6 +1,6 @@
 {
-  "notes": "Controller Display adds PS5 White, PS4 Black and Xbox Black layouts with live input highlights.",
-  "sha256": "68bbe8aa6923035f1eb62119a929707b806fdf26b1f77b6b39b47917cf079bb7",
-  "size": 40504577,
-  "version": "0.9.24"
+  "notes": "Controller Display: clean shoulder and grip cutouts, shell-only color changes and an Original button for PS5 White, PS4 Black and Xbox Black.",
+  "size": 40515541,
+  "sha256": "216d19e972814c868b2734d3ce5d426c620e56ac8e8fedaafc0d0853e9d1a81f",
+  "version": "0.9.25"
 }
