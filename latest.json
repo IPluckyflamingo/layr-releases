@@ -1,6 +1,6 @@
 {
-  "notes": "Controller Display: clean shoulder and grip cutouts, shell-only color changes and an Original button for PS5 White, PS4 Black and Xbox Black.",
-  "size": 40515541,
-  "sha256": "216d19e972814c868b2734d3ce5d426c620e56ac8e8fedaafc0d0853e9d1a81f",
-  "version": "0.9.25"
+  "notes": "Controller Display now colors the PS5 touchpad and caps, PS4 button surrounds and Xbox D-pad surround. Improved edge detail and symbol visibility. Matching Xbox ABXY caps are optional.",
+  "size": 40521110,
+  "sha256": "2c860c28317cc93d46e30a57c2f81f0296bed768045c55eefc0dbf1955d5a174",
+  "version": "0.9.26"
 }
