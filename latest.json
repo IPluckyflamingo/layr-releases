@@ -1,6 +1,6 @@
 {
-  "version": "0.9.15",
-  "sha256": "211de565560762327114890a8fc133ed521200fde5c9c4988bc3a51eeab914c2",
-  "size": 40523640,
-  "notes": "Start-up order: updates, then sign in, then Open Dashboard. Sign in with your layrcontrol.com account, with Remember me."
+  "version": "0.9.16",
+  "sha256": "31f18cefc0826e6f371a70a09c10e904f0fcba8c8e8d38d68ac19c105be0976e",
+  "size": 40524922,
+  "notes": "Smooth tab switching: previews load once and stay loaded, so switching back to Overlays is instant."
 }
