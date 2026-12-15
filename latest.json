@@ -1,6 +1,6 @@
 {
-  "version": "0.9.23",
-  "sha256": "33e5b6050011d03c9b10004397ea80cb8223cd72b0a3a941d7200f4ffe25f389",
-  "size": 40088408,
-  "notes": "Smoother Overlays page: only the previews on screen load and animate, previews you scroll past pause, and everything else waits until you scroll near it."
+  "notes": "Controller Display adds PS5 White, PS4 Black and Xbox Black layouts with live input highlights.",
+  "sha256": "68bbe8aa6923035f1eb62119a929707b806fdf26b1f77b6b39b47917cf079bb7",
+  "size": 40504577,
+  "version": "0.9.24"
 }
