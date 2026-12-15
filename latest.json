@@ -1,6 +1,6 @@
 {
-  "version": "0.9.17",
-  "sha256": "9caa0a449e40756c5d52cd0c6f2143b274192b73c43d9e54ca61e2e2ac686164",
-  "size": 40527524,
-  "notes": "Smooth page transitions: pages crossfade, the left-bar highlight slides to the tab you pick."
+  "version": "0.9.18",
+  "notes": "Follow Reel now uses all 22 Rocket League rank badges by default. Custom rank images still take priority.",
+  "sha256": "297732c66ade6dc64d6fdbb3e2162fed6f78d0cebe78e7b28903d79af8ce5abd",
+  "size": 43012308
 }
