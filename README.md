@@ -6,4 +6,9 @@ LAYR updates itself: every time it opens, it checks here for a newer release, do
 
 To get LAYR for the first time, visit [layrcontrol.com](https://layrcontrol.com).
 
-Each release is tagged `vX.Y.Z` and has one file: `LAYR-Control-Windows.zip`.
+## How releases are stored
+
+- `latest.json` names the newest version, its size and its SHA-256.
+- `releases/LAYR-Control-Windows-<version>.zip` holds each version.
+
+layrcontrol.com reads `latest.json`, and LAYR downloads the zip through layrcontrol.com and checks its SHA-256 before installing.

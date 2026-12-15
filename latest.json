@@ -1,0 +1,6 @@
+{
+  "version": "0.9.15",
+  "sha256": "211de565560762327114890a8fc133ed521200fde5c9c4988bc3a51eeab914c2",
+  "size": 40523640,
+  "notes": "Start-up order: updates, then sign in, then Open Dashboard. Sign in with your layrcontrol.com account, with Remember me."
+}
