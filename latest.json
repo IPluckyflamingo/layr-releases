@@ -1,6 +1,6 @@
 {
-  "version": "0.9.20",
-  "sha256": "58c0a5930ce35b7ef30b9b20cde28d8525f324bde5ce462eab3a89f5a841d581",
-  "size": 40613480,
-  "notes": "27 new overlays (45 total) in new categories: goals, latest cards, gift jar, fireworks, wheel, team battle, chat poll, subathon timer, webcam frames, scenes and more."
+  "version": "0.9.21",
+  "sha256": "8df4d460c4e583ffccf26b1aa88f48ec22f8c4ee580461eb945bd7b19fb07c24",
+  "size": 40653645,
+  "notes": "Text-to-speech rebuilt: 82 natural voices, who-can-speak rules, voices per role and viewer, !voice command, spam protection, queue and log."
 }
