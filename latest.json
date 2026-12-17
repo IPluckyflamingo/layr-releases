@@ -1,6 +1,6 @@
 {
-  "version": "0.9.29",
-  "sha256": "1a2944b3b75527aa1ca08e366b437f1ed8bda46fcf71ad83c7a3ab0b3cbcb75a",
-  "size": 40502007,
-  "notes": "YouTube subscribers: checks every 30 seconds, re-subscribes alert again, and LAYR's log now says what YouTube reports."
+  "version": "0.9.30",
+  "sha256": "47052e608930db830db5ea5806f169ac315307bf267aa4b6e639f4723f681ede",
+  "size": 40502081,
+  "notes": "YouTube subscribers are checked every 10 seconds while you're live."
 }
