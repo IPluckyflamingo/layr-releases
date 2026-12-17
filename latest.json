@@ -1,6 +1,6 @@
 {
-  "version": "0.9.27",
-  "sha256": "067f1fe1bbe89e8555ee06500e0f414b533176b929ac6cbb3815a60c8340266a",
-  "size": 40501174,
-  "notes": "YouTube, Kick and Facebook: press Connect in Setup, sign in on the platform's own page, and chat, Super Chats, members, follows, subs, Kicks, reactions and viewer counts feed your overlays. Connections are saved to your LAYR account. Keeps the 0.9.26 controller overlays."
+  "version": "0.9.28",
+  "sha256": "1a53fa11d3490ff4a455c8ef93b522a257a584ac1055a91db958eb7b742f3bf8",
+  "size": 40501654,
+  "notes": "YouTube subscriber alerts: new subscribers now trigger follow alerts (YouTube only lists subscribers whose subscriptions are public)."
 }
