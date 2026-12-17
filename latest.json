@@ -1,6 +1,6 @@
 {
-  "version": "0.9.28",
-  "sha256": "1a53fa11d3490ff4a455c8ef93b522a257a584ac1055a91db958eb7b742f3bf8",
-  "size": 40501654,
-  "notes": "YouTube subscriber alerts: new subscribers now trigger follow alerts (YouTube only lists subscribers whose subscriptions are public)."
+  "version": "0.9.29",
+  "sha256": "1a2944b3b75527aa1ca08e366b437f1ed8bda46fcf71ad83c7a3ab0b3cbcb75a",
+  "size": 40502007,
+  "notes": "YouTube subscribers: checks every 30 seconds, re-subscribes alert again, and LAYR's log now says what YouTube reports."
 }
