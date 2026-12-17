@@ -1,6 +1,6 @@
 {
-  "version": "0.9.30",
-  "sha256": "47052e608930db830db5ea5806f169ac315307bf267aa4b6e639f4723f681ede",
-  "size": 40502081,
-  "notes": "YouTube subscribers are checked every 10 seconds while you're live."
+  "version": "0.9.31",
+  "sha256": "3b484b5e548ccc6be08f7371c0939ba452272fe76295bff7a8c7cefb45aac385",
+  "size": 40502077,
+  "notes": "YouTube subscribers are checked every 2 seconds while you're live."
 }
