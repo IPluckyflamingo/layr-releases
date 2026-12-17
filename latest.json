@@ -1,6 +1,6 @@
 {
-  "version": "0.9.31",
-  "sha256": "3b484b5e548ccc6be08f7371c0939ba452272fe76295bff7a8c7cefb45aac385",
-  "size": 40502077,
-  "notes": "YouTube subscribers are checked every 2 seconds while you're live."
+  "version": "0.9.32",
+  "sha256": "1a1ed27b5e1ad6362dc9261c3514962f40df0448c47a5fa64d9a47ff6d2b5a7b",
+  "size": 40502587,
+  "notes": "YouTube: every new subscriber now triggers alerts, private subscriptions included (channels under 1,000 subscribers), using your exact subscriber count."
 }
